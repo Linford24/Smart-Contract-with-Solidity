@@ -1,0 +1,60 @@
+{
+  "name": "Contract with Victor Adeleke for Scotch Bonnet Pepper Farming",
+  "description": "This contract binds Victor Adeleke to farm Scotch Bonnet Pepper on land provided by NFTLand Holdings Company",
+  "image": "ipfs...link to the contract image",
+  "external_url": "normal https link to the land registry page indicating the land in question",
+  "attributes": [
+    {
+      "trait_type": "Country",
+      "value": "Nigeria"
+    },
+    {
+      "trait_type": "State",
+      "value": "Rivers"
+    },
+    {
+      "trait_type": "City",
+      "value": "Umuechem Igrwuta etche"
+    },
+    {
+      "trait_type": "GPS Coordinates",
+      "value": "4.1053 N, 1.2466 W"
+    },
+    {
+      "trait_type": "Farmer's name",
+      "value": "Victor Adeleke"
+    },
+    {
+      "trait_type": "Number of plots",
+      "display_type": "number",
+      "value": 5
+    },
+    {
+      "trait_type": "Crop",
+      "value": "Scotch Bonnet Pepper"
+    },
+    {
+      "trait_type": "Period of Contract Validity",
+      "value": "July 1st 2026 to July 1st 2027"
+    }
+  ],
+  "properties": {
+    "farming_timeline": {
+      "lifespan": "9 to 12 months",
+      "seedlings_nursery": "1 to 2 months",
+      "outfield": "3 months",
+      "to_harvest": "4 to 6 months",
+      "harvesting_season": "6 to 12 months"
+    },
+    "harvest": {
+      "expected_quantity": "4 bags of pepper weekly(15kg bag)",
+      "price_of_bag": "20 dollars",
+      "max_valuation": "1920 dollars"
+    },
+    "fertilizer": {
+      "type": "Nitrogen fertlizer",
+      "quantity": "20 liters",
+      "time_of_application": "bi-monthly"
+    }
+  }
+}
